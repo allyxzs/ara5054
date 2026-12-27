@@ -1,0 +1,33 @@
+{
+ "n": 5054,
+ "name": "Comics Lettering Curator",
+ "function": "comics lettering curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#5390d9",
+ "layout": "page",
+ "port": 50540,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (lettered pages)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><ellipse cx=\"52\" cy=\"46\" rx=\"34\" ry=\"26\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\"/><path d=\"M70 66 l4 22 18-16 M36 46 h32 M44 58 h16\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
