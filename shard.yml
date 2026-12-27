@@ -1,0 +1,10 @@
+name: ara5054
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Comics Lettering Curator — comics lettering curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5054, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5054:
+    main: src/main.cr
